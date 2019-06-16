@@ -17,8 +17,6 @@
 * Use the same dataset above
 * Use train_test_split to create training and testing part
 * Evaluate the model on testing part
-![Da](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/tree/master/ICP4/Documentation)
-
 ![pgm2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP4/Documentation/Pgm2.PNG)
 
 ![Out2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP4/Documentation/Out2.PNG)
@@ -30,8 +28,6 @@
 
 
 **4. use the SVM with RBF kernel on the same dataset. How the result changed?**
-
-![Da3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/tree/master/ICP4/Documentation)
 
 ![pgm3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP4/Documentation/Pgm3.PNG)
 
