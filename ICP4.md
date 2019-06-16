@@ -25,6 +25,8 @@
 
 * Which algorithm you got better accuracy? Can you justify why?
 
+**SVM got better accuracy as accuracy on test data is higher for SVM over naive bayes, it would have been better because Naive Bayes considers there exists no correlation between input data**
+
 
 
 **4. use the SVM with RBF kernel on the same dataset. How the result changed?**
@@ -34,4 +36,4 @@
 
 ![Out3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP4/Documentation/Out3.PNG)
 
-Change in Results: 
+Change in Results: **Results got improved**
