@@ -2,7 +2,7 @@
 # **1.Delete all the outlierdata for the GarageArea field**
 * for this task you need to plot GaurageArea field and SalePrice in scatter plot
 * then check which numbers are anomalies. 
-## **GarageArea **
+## **GarageArea**
 ![Garage](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP5/Documentation/GarageArea.PNG)
 
 ## **SalesPrice**
