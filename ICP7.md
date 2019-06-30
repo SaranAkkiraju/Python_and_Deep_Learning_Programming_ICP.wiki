@@ -16,22 +16,20 @@
 ### c. Stemming
 ![stem](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/Stemming.PNG)
 
-### d. Lemmatization 
-
 ### e. Trigram
 ![trigram](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/Trigram.PNG)
 
 ### f. Named Entity Recognition
 ![NER](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/Named_Entity_Recogn.PNG)
 
-4. Change the classifier in the given code to
-a.  KNeighborsClassifierand see how accuracy changes
+### 4. Change the classifier in the given code to
+### a.  KNeighborsClassifierand see how accuracy changes
 ![KNN](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/KNN.PNG)
 
-b. change the tfidf vectorizer to use bigram and see how the accuracy changes TfidfVectorizer(ngram_range=(1,2))
+### b. change the tfidf vectorizer to use bigram and see how the accuracy changes TfidfVectorizer(ngram_range=(1,2))
 ![norm](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/MultinomialNM.PNG)
 
 ![bi](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/MultinomialNM_BIGRAM.PNG)
 
-c. Put argument stop_words='english' and see how accuracy changes
+### c. Put argument stop_words='english' and see how accuracy changes
 ![stop_words](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP7/Documentation/Stop_words.PNG)
