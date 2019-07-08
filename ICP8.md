@@ -1,29 +1,26 @@
-Objective
-Use the use case in the class:
-Add a more dense layer to the existing code and check how the accuracy changes.
-Change the data source to Breast Cancer dataset
-Adding Dense Layers
-Importing the necessary libraries in Python which are Pandas, Keras and Sklearn.
+# Objective
+* Use the use case in the class:
+   Add a more dense layer to the existing code and check how the accuracy changes.
+* Change the data source to Breast Cancer dataset
 
+## Adding Dense Layers
 
-Reading the CSV as a pandas data frame.
-Splitting the data into test and train.
-25% of the dataset in test and remaining is training split.
+![1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP8/Documentation/1.PNG)
+* Importing the necessary libraries in Python which are NumPy, Pandas, Keras and Sklearn.
 
+![2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP8/Documentation/2.PNG)
+* Reading the CSV as a pandas data frame.
+* Splitting the data into test and train.
+* 25% of the dataset in test and remaining is training split.
 
-Initializing the Sequential Model.
-Earlier we used only one hidden layer and one output layer.
-Hyperparameters used are Number of neurons: 20, Input Dim: 8, Activation: Relu and Activation for output: Sigmoid
-Accuracy with one hidden layer, we got around 67%
+![3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP8/Documentation/3.PNG)
+* Initializing the Sequential Model.
+* we used 4 hidden layers and one output layer.
+* Hyperparameters used are Number of neurons: 20,30,40,50 Input Dim: 8, Activation: Relu and Activation for output: Sigmoid.
+* Iterated through the no of neurons list and added a new layer for each of it with Activation: Relu.
 
-
-
-
-Initializing the Sequential Model.
-Later we used only 4 hidden layers and one output layer.
-Hyperparameters used are Number of neurons: 20,30,40,50 Input Dim: 8, Activation: Relu and Activation for output: Sigmoid.
-Iterated through the no of neurons list and added a new layer for each of it with Activation: Relu.
-Accuracy with one hidden layer, we got around 63%
+![4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP8/Documentation/4.PNG)
+* Accuracy with one hidden layer, we got around 63%
 
 
 
