@@ -8,6 +8,7 @@
 
 ## Reading data
 ![C2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C2.PNG)
+![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O1.PNG)
 
 ## Data Preprocessing
 ![C3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C3.PNG)
@@ -30,11 +31,11 @@
 ## Loss
 ![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C5.PNG)
 
-![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O1.PNG)
+![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O2.PNG)
 
 ## Accuracy
 ![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C6.PNG)
-![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O2.PNG)
+![O3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O3.PNG)
 
 ## Reading News20 group
 ![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C7.PNG)
