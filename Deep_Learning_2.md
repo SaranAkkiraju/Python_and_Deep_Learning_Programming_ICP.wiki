@@ -39,13 +39,13 @@ for the training and test data
 * Loss function used is categorical_crossentropy, metric used is accuracy, batch size is 256 and no of epochs is 20
 Accuracy is 98.12
 
-## accuracy
+## Loss
 
 ![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C6.PNG)
 
 ![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O2.PNG)
 
-## Loss
+## Accuracy
 
 ![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C7.PNG)
 
