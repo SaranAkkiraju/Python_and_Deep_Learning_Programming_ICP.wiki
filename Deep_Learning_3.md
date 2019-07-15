@@ -3,6 +3,12 @@
 * Add embedding layer to the model, did you experience any improvement?
 * Apply the code on 20_newsgroup data set we worked in the previous classesfromsklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
+The 3 mistakes in the code given are:
+
+* Input dimensions should be vocab_size
+* Output neurons should be 3 for positive, negative, neutral in the target column of dataset.
+* Output layer activation function should be softmax as it works best for the multi class classification
+
 ## Importing libraries
 ![C1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C1.PNG)
 
