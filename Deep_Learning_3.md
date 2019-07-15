@@ -13,7 +13,19 @@
 ![C3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C3.PNG)
 
 ## Modelling with adding embedded layers
+* Compressed the dataset to 20000 records.
+* Tokenizing the data and converting into the text to matrix form.
+* Used the label encoder method to convert the text to digits and fit, transformed the data.
+* Split data into train and test which is considering the 25% as the test data.
+* Used the deep learning sequential model with 2 layers.
+* 1st layer used is Embedded layer which finds out the meaning and captures the semantic relationships within the data. It follows the default word2vec algorithm which looks at the bigrams relationship among the data
+* 2nd layer - No of neurons is 300 and activation function is relu.
+* Output layer - No of neurons is 20 and activation function is softmax as the output layer
+* No of the epoch is 5, Batch size is 256 and loss function used is sparse_categorical_crossentropy
+* Accuracy is 62%
+
 ![C4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C4.PNG)
+![O4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O4.PNG)
 
 ## Loss
 ![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C5.PNG)
@@ -23,3 +35,10 @@
 ## Accuracy
 ![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C6.PNG)
 ![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O2.PNG)
+
+## Reading News20 group
+![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/C7.PNG)
+
+* Used the logic similar to the above  
+![O4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP10/Documentation/O4.PNG)
+
