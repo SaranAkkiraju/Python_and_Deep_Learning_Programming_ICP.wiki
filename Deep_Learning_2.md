@@ -37,7 +37,9 @@ for the training and test data
 * 3rd layer - both Tanh and sigmoid. sigmoid with No of neurons 512 gives better results
 * final layer is softmax layer and No of neurons are 10.
 * Loss function used is categorical_crossentropy, metric used is accuracy, batch size is 256 and no of epochs is 20
-Accuracy is 98.12
+
+![O6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O6.PNG)
+Accuracy is 96.74
 
 ## Loss
 
@@ -62,12 +64,5 @@ Plot one of the image in the test data, and then do inferencing to check what th
 ## Bonus
 
 ### Modelling deep learning model without scaling.
-
-Converting the train and test labels to categorical variables.
-Initializing the deep learning sequential model.
-Initial layer is activation: Relu and No of neurons are 512
-For the second activation layer is also Relu and No of neurons are 512
-Fro the 3rd layer added a new function which iterates for both Tanh and sigmoid. By seeing the accuracy for both the activation layers. We would take one of the activation layer. Here the best one is sigmoid and No of neurons is 512
-final layer is softmax layer to generate the predicted outputs and No of neurons are 10.
-Loss function used is categorical_crossentropy, metric used is accuracy, batch size is 256 and no of epochs is 20
-Accuracy is 97
+![O5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O5.PNG)
+Accuracy is 93
