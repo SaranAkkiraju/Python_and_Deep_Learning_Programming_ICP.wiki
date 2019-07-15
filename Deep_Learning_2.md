@@ -28,28 +28,41 @@ for the training and test data
 * Converting the train and test labels to categorical variables.
 
 
-Modelling and adding layers to the model.
-Initializing the deep learning sequential model.
-Initial layer is activation: Relu and No of neurons are 512
-For the second activation layer is also Relu and No of neurons are 512
-Fro the 3rd layer added a new function which iterates for both Tanh and sigmoid. By seeing the accuracy for both the activation layers. We would take one of the activation layer. Here the best one is sigmoid and No of neurons is 512
-final layer is softmax layer to generate the predicted outputs and No of neurons are 10.
-Loss function used is categorical_crossentropy, metric used is accuracy, batch size is 256 and no of epochs is 20
+## Modelling and adding layers to the model.
+![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C5.PNG)
+
+* Initializing the deep learning sequential model.
+* Initial layer is activation: Relu and No of neurons are 512
+* 2nd activation layer - Relu , No of neurons are 512
+* 3rd layer - both Tanh and sigmoid. sigmoid with No of neurons 512 gives better results
+* final layer is softmax layer and No of neurons are 10.
+* Loss function used is categorical_crossentropy, metric used is accuracy, batch size is 256 and no of epochs is 20
 Accuracy is 98.12
 
+## accuracy
 
+![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C6.PNG)
 
+![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O2.PNG)
 
-Plotting the accuracy and loss
+## Loss
 
+![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C7.PNG)
 
+![O3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O3.PNG)
 
+## Image and verification
 
-Plotting the image and verification
+![C8](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/C8.PNG)
+
+![O4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP9/Documentation/O4.PNG)
+
 Plot one of the image in the test data, and then do inferencing to check what the prediction of the fitted model on that single image in the test data
 
+## Bonus
 
-Modelling deep learning model without scaling.
+### Modelling deep learning model without scaling.
+
 Converting the train and test labels to categorical variables.
 Initializing the deep learning sequential model.
 Initial layer is activation: Relu and No of neurons are 512
