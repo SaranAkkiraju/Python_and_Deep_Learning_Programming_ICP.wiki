@@ -31,7 +31,7 @@
 * Adding a final layer of softmax to generate the predicted outputs.
 * No of epochs were given is 2, as per the system configurations constrains.
 * The loss function used is categorical_crossentropy and LR is 0.01, a metric used is accuracy
-* Accuracy is 27%
+* Accuracy is 39.59%
 * **As of now, we can see that the accuracy is reduced and but if we increase the no of epochs on both the cases the second case could yield more accuracy than the 1st.**
 ![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out1.PNG)
   
