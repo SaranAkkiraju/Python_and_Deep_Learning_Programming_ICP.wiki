@@ -43,6 +43,8 @@ Check the same index value in the predicted values it should be highest compared
 ![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out2.PNG)
 
 ## Tensorboard plots
+![O5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out5.PNG)
+
 ![O3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out3.PNG)
 
 ![O4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out4.PNG)
