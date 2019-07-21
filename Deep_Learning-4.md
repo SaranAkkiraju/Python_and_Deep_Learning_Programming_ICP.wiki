@@ -1,8 +1,8 @@
-Objective
-Adding layers and checking the accuracy
-Visualizing the graph and loss with TensorBoard
-predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
-Importing the necessary libraries. Here the most imp libraries are Keras, Numpy and matplotlib.
+# Objective
+1. Adding layers and checking the accuracy
+1. Visualizing the graph and loss with TensorBoard
+1. predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
+1. Importing the necessary libraries. Here the most imp libraries are Keras, Numpy and matplotlib.
 
 
 Reading the data
