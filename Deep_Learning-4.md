@@ -3,7 +3,7 @@
 1. Visualizing the graph and loss with TensorBoard
 1. predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
 
-## Importing the necessary librarie Keras, Numpy 
+## Importing libraries Keras, Numpy 
 ![C1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code1.PNG)
 
 ## Data Read
@@ -33,11 +33,16 @@
 * The loss function used is categorical_crossentropy and LR is 0.01, a metric used is accuracy
 * Accuracy is 27%
 * **As of now, we can see that the accuracy is reduced and but if we increase the no of epochs on both the cases the second case could yield more accuracy than the 1st.**
+![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out1.PNG)
   
 ## Model Performance
 ![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code5.PNG)
 Seeing the first 4 numerical labeled data in the test, and then do inferencing to check what the prediction of the fitted model.
 
 Check the same index value in the predicted values it should be highest compared to other 9 values then it is predicted correctly. The third image has 1 for the 9th class and see the values in the predicted values, it is the highest values.
+![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out2.PNG)
 
 ## Tensorboard plots
+![O3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out3.PNG)
+
+![O4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Out4.PNG)
