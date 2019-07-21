@@ -4,17 +4,21 @@
 1. predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
 
 ## Importing the necessary librarie Keras, Numpy 
+![C1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code1.PNG)
 
 ## Data Read
+![C2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code2.PNG)
 * Reading the cifar10 data.
 * Splitting the data into test and train
 
 ## Data Pre-Processing
-
+![C3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code3.PNG)
 * Converting into float type and dividing it by 255to normalize the data.
 * Converting the categorical data to numerical data.
 
 ## Creating Model and Adding layers
+![C4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code4.PNG)
+
 * Initializing the deep learning sequential model.
 * Adding below layers to the existing model
 * Adding Conv2D layer is activation: Relu output-shape 64 feature maps with a size of 3×3
@@ -31,6 +35,7 @@
 * **As of now, we can see that the accuracy is reduced and but if we increase the no of epochs on both the cases the second case could yield more accuracy than the 1st.**
   
 ## Model Performance
+![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP11/Documentation/Code5.PNG)
 Seeing the first 4 numerical labeled data in the test, and then do inferencing to check what the prediction of the fitted model.
 
 Check the same index value in the predicted values it should be highest compared to other 9 values then it is predicted correctly. The third image has 1 for the 9th class and see the values in the predicted values, it is the highest values.
