@@ -3,7 +3,7 @@
 1. Apply GridSearchCV on the source code provided in the class
 1. Apply the code on spam data set available in the source code (text classification on the spam.csvdata set)
 
-Importing Libraries- Keras, Sklearn and numpy.
+## Importing Libraries- Keras, Sklearn and numpy.
 ![C1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code1.PNG)
 
 ## Data Reading
@@ -66,8 +66,8 @@ we see that the predicted value is negative
 
 ## Data Reading
 ![C10](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code10.PNG)
-## Reading the CSV as a pandas data frame.
-## Having only necessary two columns in the data frame.
+* Reading the CSV as a pandas data frame.
+* Having only necessary two columns in the data frame.
 
 
 ## Data Preprocessing
@@ -78,19 +78,15 @@ we see that the predicted value is negative
 * Used the tokenizer API and performed fit to text and text to sequence methods on the text data.
 * No of neurons and embedded dimensions are 128 and 196
 
-## Model Creation
+## Model Creation and execution
 ![C12](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code12.PNG)
 * Initialized the sequential layer
 * Added the embedded layer, dropout is 0.2 and output layer is softmax
 * Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
 * Converting the categorical Y data to the numerical format and split it into test and train data.
-
-
-## Model Execution
-* Converting the categorical Y data to the numerical format and split it into test and train data
 * Batch size used is 32 and called the model
 * Fit on the train data, no of epochs used is 2
 
-## Model Evaluation
+## Model Evalution
 ![C13](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code13.PNG)
 * performed evaluate to calculate the accuracy and loss values
