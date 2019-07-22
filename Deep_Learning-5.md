@@ -13,7 +13,6 @@ Importing Libraries- Keras, Sklearn and numpy.
 
 ## Data Preprocessing
 ![C3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code3.PNG)
-![C4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code4.PNG)
 * Replacing the special characters and rt in the text data with empty space
 * Maximum features taken is 2000.
 * Converting the text data into lower case
@@ -21,7 +20,7 @@ Importing Libraries- Keras, Sklearn and numpy.
 * No of neurons and embedded dimensions are 128 and 196
 
 ## Model creation
-![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code5.PNG)
+![C4](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code4.PNG)
 * Initialized the sequential layer
 * Added the embedded layer, dropout is 0.2 and output layer is softmax
 * Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
@@ -30,14 +29,14 @@ Importing Libraries- Keras, Sklearn and numpy.
 
 
 ## Model execution
-![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code6.PNG)
+![C5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code5.PNG)
 Batch size used is 32 and called the model
 Fit on the train data, no of epochs used is 7 and callback is tensorboard
 performed evaluate to calculate the accuracy and loss values
 
 
 ## Grid Search CV
-![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code7.PNG)
+![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code6.PNG)
 * Used the grid search CV to find out the best hyperparameters to train the model.
 * Batch sizes are taken are 32 and 64. No of epochs used is 1 and 2.
 * Initialized the Grid Search Model with the above parameters while fitting the model on the train data.
@@ -46,14 +45,14 @@ performed evaluate to calculate the accuracy and loss values
 
 
 ## Save and Load Model
+![C7](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code7.PNG)
 ![C8](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code8.PNG)
-![C9](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code9.PNG)
 * Using the pickle, saved the trained model as .pkl file.
 * Loaded the .pkl file and performed evaluating on it
 
 
 ## Predicting the sentiment value on the new test string.
-![C10](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code10.PNG)
+![C9](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code9.PNG)
 Taking the string and converting into pandas column.
 Performing the preprocessing which is converting the text data into lower case and removing the special characters.
 Converting the preprocessed text into the numerical format, which is used the tokenizer API and performed fit to text and text to sequence methods on the text data
@@ -66,13 +65,13 @@ we see that the predicted value is negative
 ### Performing on SPAM data set
 
 ## Data Reading
-![C11](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code11.PNG)
+![C10](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code10.PNG)
 ## Reading the CSV as a pandas data frame.
 ## Having only necessary two columns in the data frame.
 
 
 ## Data Preprocessing
-![C12](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code12.PNG)
+![C11](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code11.PNG)
 * Converting the text data into lower case
 * Replacing the special characters in the text data with empty space
 * Maximum features taken is 2000.
@@ -80,7 +79,7 @@ we see that the predicted value is negative
 * No of neurons and embedded dimensions are 128 and 196
 
 ## Model Creation
-![C13](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code13.PNG)
+![C12](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code12.PNG)
 * Initialized the sequential layer
 * Added the embedded layer, dropout is 0.2 and output layer is softmax
 * Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
@@ -93,4 +92,5 @@ we see that the predicted value is negative
 * Fit on the train data, no of epochs used is 2
 
 ## Model Evaluation
+![C13](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code13.PNG)
 * performed evaluate to calculate the accuracy and loss values
