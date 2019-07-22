@@ -33,7 +33,7 @@
 Batch size used is 32 and called the model
 Fit on the train data, no of epochs used is 7 and callback is tensorboard
 performed evaluate to calculate the accuracy and loss values
-
+![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Out1.PNG)
 
 ## Grid Search CV
 ![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code6.PNG)
@@ -49,7 +49,7 @@ performed evaluate to calculate the accuracy and loss values
 ![C8](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code8.PNG)
 * Using the pickle, saved the trained model as .pkl file.
 * Loaded the .pkl file and performed evaluating on it
-
+![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Out2.PNG)
 
 ## Predicting the sentiment value on the new test string.
 ![C9](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code9.PNG)
@@ -60,7 +60,7 @@ we see that the predicted value is negative
 
 
 # Bonus points : Tensorboard loss and accuracy
-
+![O5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Out5.PNG)
 
 ### Performing on SPAM data set
 
@@ -90,3 +90,4 @@ we see that the predicted value is negative
 ## Model Evalution
 ![C13](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Code13.PNG)
 * performed evaluate to calculate the accuracy and loss values
+![O5](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP12/Documentation/Out5.PNG)
