@@ -25,6 +25,7 @@
 ![O1](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Out1.PNG)
 
 **Visualization**
+
 ![C6](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Code6.PNG)
 ![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Out2.PNG)
 
@@ -48,5 +49,6 @@
 ![O3](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Out3.PNG)
 
 **Visualization**
+
 ![C12](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Code12.PNG)
 ![O2](https://github.com/SaranAkkiraju/Python_and_Deep_Learning_Programming_ICP/blob/master/ICP13/Documentation/Out4.PNG)
